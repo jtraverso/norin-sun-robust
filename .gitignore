@@ -1,0 +1,9 @@
+.lake/
+__pycache__/
+*.olean
+*.ilean
+*.ir
+*.aux
+*.log
+*.out
+.question8-*/

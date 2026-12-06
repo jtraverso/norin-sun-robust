@@ -1,0 +1,32 @@
+name = "norin_sun_robusto"
+version = "0.1.0"
+defaultTargets = ["RobustNorinSunArithmetic", "RobustNorinSunFormalization"]
+
+[[lean_lib]]
+name = "RobustNorinSunArithmetic"
+
+[[lean_lib]]
+name = "RobustNorinSunDensity"
+srcDir = "optimizacion"
+globs = ["RobustNorinSunDensity", "RobustNorinSunOptimization"]
+
+[[lean_lib]]
+name = "RobustNorinSunFormalization"
+srcDir = "formalizacion"
+globs = [
+  "AsymptoticBlocks", "BlockCut", "CappedDualOptimum", "CappedPriceCut",
+  "CappedPrimalDual", "ColoredBudget", "ConeRatio", "ConeTriangleCover",
+  "ConflictPruning", "ConflictWedgeCount", "ExtremalMatching", "ExtremalTripartite",
+  "FiniteLPDuality", "IntegerConflictCut",
+  "FourPositionCertificate", "FourPositionGlobal", "FourPositionTransport",
+  "PivotAbsorption", "PivotChoice", "PivotIncidence", "PivotRestoration", "RamseyConeBridge",
+  "PositionSupport", "Question8Criterion", "RobustCutInduction", "RobustNorinSunGraph",
+  "RobustNorinSunLinear", "RobustNorinSunSqrt", "SupportRelabeling",
+  "ThresholdMoments", "ThresholdSupport", "TriangleIncidence", "TriangleRestoration", "UniformCut", "WedgeAndPrice",
+  "WeightedBlowup", "WeightedCutRounding", "WeightedRobust"
+]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "c55e6e786f49471c72fbddbec5415808896aec1e"

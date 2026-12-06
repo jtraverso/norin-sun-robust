@@ -1,0 +1,5 @@
+PASS: 761 labelled coloured graphs, including all non-injective quadruples.
+PASS: matching check on 761 labelled graphs and weighted partition check on 697.
+PASS: 43833 labeled graphs without a fully marked triangle
+PASS: direct computation of (3) on 666 colored supports without an all-marked triangle.
+PASS: Clebsch witness, 16 vertices, 40 edges, clique-free at order three, independence number five.

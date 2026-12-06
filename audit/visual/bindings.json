@@ -1,0 +1,34 @@
+{
+  "01_manuscript/norin-sun-en.pdf": {
+    "pdf_sha256": "f3ac4c19ccee08409d91834df53cb9382661443a26feb751850f8fb0c2d8acef",
+    "sheet_sha256": "e1542012e7b362ed146d41147f473f4cfe73e753e6a6efab6ca9d47bdef96f04"
+  },
+  "01_manuscript/norin-sun-es.pdf": {
+    "pdf_sha256": "216e22cd39885d496bf900a1091c7a92bbf9476e34a7780116bd20f80a56f61f",
+    "sheet_sha256": "d4f8b22ca6cff331450af7e672fd67d7b02cb8fedbc928d16c34a17a18dbaa55"
+  },
+  "05_formalization/companion-en.pdf": {
+    "pdf_sha256": "da1a55df2e8adcdcb7a3999df6d77177252ba0efac919f60dac147a9098612be",
+    "sheet_sha256": "0ffd8c3d6fd46cf4edb240b86d0b35341e37b3ff3d64b6d9061b46949f9a1985"
+  },
+  "05_formalization/companion-es.pdf": {
+    "pdf_sha256": "e627f355f37829a0d7aead14e6dabb1d4a2398a918d3f944b5c7dc400e8b9cc2",
+    "sheet_sha256": "9ebed7d17c1e4fb6242760712642721efefebe6e61951a63ee70e0084d684b38"
+  },
+  "06_proof_ledger/ledger-en.pdf": {
+    "pdf_sha256": "58c8a4cea447a70d4ac17216653aa5ec70b0a414a9f4c828b79a0851958901cd",
+    "sheet_sha256": "2153c8a877862b17a81869aa72f4ab4eff5a1c1194d57f4af533ea432af017e7"
+  },
+  "06_proof_ledger/ledger-es.pdf": {
+    "pdf_sha256": "23f34646abf0145f450b74112a7a2ca752b99223c325519a63ebe718a57ab2a1",
+    "sheet_sha256": "8af3d04b1f10b0df61858d5c314c6aa6c6848937e35d51884b49ab7403efabd0"
+  },
+  "07_question8/question8-en.pdf": {
+    "pdf_sha256": "e2fd9e81764f4ed04c5f5b1fe2ff7086f18a6858a92c3392894f375a4d95130a",
+    "sheet_sha256": "278a1ce11856289aced32c484b9dec9db24aef1b9193233d26bcd51d1aadbaa7"
+  },
+  "07_question8/question8-es.pdf": {
+    "pdf_sha256": "7b524fad1c1cc11b2361b2232ed2a7ef91520e4ea6a381887a9c1a46b72c2f3e",
+    "sheet_sha256": "00f6dd44232f881864b1d261566a373acaeae7b4cdad51b7b340a265b809375b"
+  }
+}

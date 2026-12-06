@@ -1,0 +1,787 @@
+Lean (version 4.35.0-rc3, x86_64-w64-windows-gnu, commit 470d5ce1400764999581fd26d5d72b00d990b0f4, Release)
+PASS: 44 source modules including the pinned upstream source; 113 declarations audited.
+
+[BlockCut]
+'RobustNorinSun.restore_pair' depends on axioms: [propext]
+'RobustNorinSun.restore_cut_average' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[ConeRatio]
+ConeRatio.lean:47:8: warning: automatically included section variable(s) unused in theorem `_private.ConeRatio.0.RobustNorinSun.endpoint_mem`:
+  [Fintype V]
+  [DecidableEq V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] [DecidableEq V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+ConeRatio.lean:144:40: warning: Unused tactic linter: `ring` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+ConeRatio.lean:144:40: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+'RobustNorinSun.coneTau_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RobustNorinSun.cone_ratio_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+ConeRatio.lean:167:0: warning: automatically included section variable(s) unused in theorem `RobustNorinSun.cone_triangle_at_apex`:
+  [Fintype V]
+  [DecidableEq V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] [DecidableEq V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+ConeRatio.lean:172:0: warning: automatically included section variable(s) unused in theorem `RobustNorinSun.cone_triangle_uses_apex`:
+  [Fintype V]
+  [DecidableEq V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] [DecidableEq V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'RobustNorinSun.cone_triangle_uses_apex' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[ConflictPruning]
+'RobustNorinSun.orderedConflicts_erase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RobustNorinSun.orderedConflicts_even' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RobustNorinSun.prune_conflicts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RobustNorinSun.prune_conflicts_integer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RobustNorinSun.square_root_of_linear' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[ConeTriangleCover]
+ConeTriangleCover.lean:40:8: warning: automatically included section variable(s) unused in theorem `_private.ConeTriangleCover.0.RobustNorinSun.card_joinCover`:
+  [Fintype V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+ConeTriangleCover.lean:51:8: warning: automatically included section variable(s) unused in theorem `_private.ConeTriangleCover.0.RobustNorinSun.mem_spoke_join`:
+  [Fintype V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+ConeTriangleCover.lean:60:8: warning: automatically included section variable(s) unused in theorem `_private.ConeTriangleCover.0.RobustNorinSun.mem_base_join`:
+  [Fintype V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'RobustNorinSun.triangleTau_cone_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RobustNorinSun.triangleTau_eq_on_edges' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[FiniteLPDuality]
+FiniteLPDuality.lean:115:116: warning: This simp argument is unused:
+  Finset.sum_ite
+
+Hint: Omit it from the simp argument list.
+  [apply] simp_all +decide
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+FiniteLPDuality.lean:281:228: warning: This simp argument is unused:
+  he.ne'
+
+Hint: Omit it from the simp argument list.
+  [apply] simp +decide [mul_assoc, mul_comm, mul_left_comm, Finset.mul_sum _ _ _]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+FiniteLPDuality.lean:281:236: warning: This simp argument is unused:
+  mul_assoc
+
+Hint: Omit it from the simp argument list.
+  [apply] simp +decide [he.ne', mul_comm, mul_left_comm, Finset.mul_sum _ _ _]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+FiniteLPDuality.lean:281:247: warning: This simp argument is unused:
+  mul_comm
+
+Hint: Omit it from the simp argument list.
+  [apply] simp +decide [he.ne', mul_assoc, mul_left_comm, Finset.mul_sum _ _ _]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+FiniteLPDuality.lean:281:257: warning: This simp argument is unused:
+  mul_left_comm
+
+Hint: Omit it from the simp argument list.
+  [apply] simp +decide [he.ne', mul_assoc, mul_comm, Finset.mul_sum _ _ _]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+FiniteLPDuality.lean:317:49: warning: This simp argument is unused:
+  Finset.sum_add_distrib
+
+Hint: Omit it from the simp argument list.
+  [apply] simp +decide [mul_comm] at hy_row ⊢
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+FiniteLPDuality.lean:325:23: warning: This simp argument is unused:
+  Finset.sum_eq_zero_iff_of_nonneg
+
+Hint: Omit it from the simp argument list.
+  [apply] simp_all +decide [mul_nonneg]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+FiniteLPDuality.lean:325:57: warning: This simp argument is unused:
+  mul_nonneg
+
+Hint: Omit it from the simp argument list.
+  [apply] simp_all +decide [Finset.sum_eq_zero_iff_of_nonneg]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+
+[PositionSupport]
+'RobustNorinSun.positionSupport_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RobustNorinSun.position_sum_le_of_fibers' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[Erdos134]
+'Erdos134.erdos_134' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[Question8Criterion]
+Question8Criterion.lean:41:33: warning: Unused tactic linter: `ring` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Question8Criterion.lean:41:33: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+'RobustNorinSun.question8_coefficient_one_of_small_independence' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+[FourPositionCertificate]
+'RobustNorinSun.FourPositions.supportTable_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RobustNorinSun.FourPositions.smallCertificates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RobustNorinSun.FourPositions.certificatesFour' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RobustNorinSun.FourPositions.certificate_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[FourPositionTransport]
+'RobustNorinSun.FourPositions.inequalities_on_Fin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RobustNorinSun.FourPositions.decode_encode' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RobustNorinSun.FourPositions.sum_supportTable' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[RobustNorinSunArithmetic]
+'RobustNorinSunArithmetic.dense_pivot_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RobustNorinSunArithmetic.dense_pivot_budget_only_conflicts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RobustNorinSunArithmetic.hybrid_pivot_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RobustNorinSunArithmetic.capped_dual_sqrt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RobustNorinSunArithmetic.tripartite_constant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RobustNorinSunArithmetic.tripartite_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RobustNorinSunArithmetic.four_partite_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RobustNorinSunArithmetic.many_parts_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RobustNorinSunArithmetic.balanced_tripartite_arbitrary_marks' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RobustNorinSunArithmetic.marked_triangle_neighbor' depends on axioms: [propext]
+'RobustNorinSunArithmetic.marked_triangle_restoration' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RobustNorinSunArithmetic.linear_pivot_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RobustNorinSunArithmetic.linear_capped_dual_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RobustNorinSunArithmetic.refined_pivot_edge_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RobustNorinSunArithmetic.refined_triangle_restoration' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RobustNorinSunArithmetic.refined_capped_dual_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RobustNorinSunArithmetic.conflict_imbalance_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RobustNorinSunArithmetic.refined_dense_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RobustNorinSunArithmetic.refined_dense_triangle_restoration' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[RamseyConeBridge]
+RamseyConeBridge.lean:27:51: warning: This simp argument is unused:
+  Function.comp_def
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [one_div]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+RamseyConeBridge.lean:27:31: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+RamseyConeBridge.lean:27:41: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'RobustNorinSun.exists_cone_family_of_small_independence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RobustNorinSun.small_independence_of_kim_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[RobustNorinSunDensity]
+'RobustNorinSunDensity.high_degree_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RobustNorinSunDensity.dense_open_wedge_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RobustNorinSunDensity.cut_constant_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RobustNorinSunDensity.cut_constant_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RobustNorinSunDensity.pivot_after_open_wedges' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[RobustNorinSunOptimization]
+'RobustNorinSunOptimization.dual_integer_interpolation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RobustNorinSunOptimization.normalized_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RobustNorinSunOptimization.imbalance_at_unit_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RobustNorinSunOptimization.flag_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RobustNorinSunOptimization.cut_budget_from_rounding' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[SupportRelabeling]
+SupportRelabeling.lean:13:0: warning: automatically included section variable(s) unused in theorem `RobustNorinSun.mapPositions_injective`:
+  [DecidableEq V]
+  [DecidableEq W]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq V] [DecidableEq W] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'RobustNorinSun.image_supportFiber' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RobustNorinSun.sum_supportFiber' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[WedgeAndPrice]
+WedgeAndPrice.lean:226:65: warning: This simp argument is unused:
+  hp
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [h]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'RobustNorinSun.high_degree_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RobustNorinSun.high_degree_square_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RobustNorinSun.openWedgeBudget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RobustNorinSun.degreeSquareBudget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RobustNorinSun.cappedConflict_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RobustNorinSun.cappedConflict_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[FourPositionGlobal]
+'RobustNorinSun.FourPositions.inequalities_on_graph' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[PivotAbsorption]
+PivotAbsorption.lean:41:24: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'RobustNorinSun.FourPositions.absorption' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[SmallIndependence]
+SmallIndependence.lean:32:42: warning: This simp argument is unused:
+  Function.comp_def
+
+Hint: Omit it from the simp argument list.
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'RobustNorinSun.exists_triangleFree_small_independence' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[PivotIncidence]
+'RobustNorinSun.FourPositions.certified_pivot_excess' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[ThresholdMoments]
+'RobustNorinSun.Threshold.average_deleted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RobustNorinSun.Threshold.average_marked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RobustNorinSun.Threshold.average_wedge' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[ColoredBudget]
+ColoredBudget.lean:22:0: warning: automatically included section variable(s) unused in theorem `RobustNorinSun.FourPositions.conflictBound_restrict`:
+  [DecidableEq V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'RobustNorinSun.FourPositions.dense_colored_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RobustNorinSun.FourPositions.conflictBound_restrict' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[PivotRestoration]
+PivotRestoration.lean:23:0: warning: automatically included section variable(s) unused in theorem `RobustNorinSun.FourPositions.localExcess_symmetrized`:
+  [Fintype V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+PivotRestoration.lean:52:0: warning: automatically included section variable(s) unused in theorem `RobustNorinSun.FourPositions.restore_ordered_pair`:
+  [Fintype V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'RobustNorinSun.FourPositions.restore_ordered_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RobustNorinSun.FourPositions.pivot_restoration' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[RobustCutInduction]
+'RobustNorinSun.FourPositions.cut_by_induction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RobustNorinSun.FourPositions.pivot_cost_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[PivotChoice]
+PivotChoice.lean:11:0: warning: automatically included section variable(s) unused in theorem `RobustNorinSun.FourPositions.pivot_block_card`:
+  [DecidableEq V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+PivotChoice.lean:115:16: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+'RobustNorinSun.FourPositions.pivot_from_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[Question8]
+'RobustNorinSun.question8_coefficient_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[UniformCut]
+'RobustNorinSun.FourPositions.uniform_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[TriangleRestoration]
+TriangleRestoration.lean:65:12: warning: This simp argument is unused:
+  hx
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hy, sameSide, eq_comm, hs x y, mark, edge]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+TriangleRestoration.lean:65:16: warning: This simp argument is unused:
+  hy
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hx, sameSide, eq_comm, hs x y, mark, edge]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+TriangleRestoration.lean:80:71: warning: This simp argument is unused:
+  or_left_comm
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [R, T, or_comm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'RobustNorinSun.FourPositions.marked_triangle_block' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[RobustNorinSunLinear]
+RobustNorinSunLinear.lean:48:6: warning: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+RobustNorinSunLinear.lean:49:32: warning: This simp argument is unused:
+  hzero
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [n, numberMarked, missingPairs]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'RobustNorinSun.FourPositions.robust_norin_sun_linear' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[RobustNorinSunGraph]
+RobustNorinSunGraph.lean:79:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+'RobustNorinSun.exists_cut_robust' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[RobustNorinSunSqrt]
+RobustNorinSunSqrt.lean:15:0: warning: automatically included section variable(s) unused in theorem `RobustNorinSun.edgeConflict_symm`:
+  [Fintype V]
+  [DecidableEq V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] [DecidableEq V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+RobustNorinSunSqrt.lean:22:8: warning: automatically included section variable(s) unused in theorem `_private.RobustNorinSunSqrt.0.RobustNorinSun.pair_iff`:
+  [Fintype V]
+  [DecidableEq V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] [DecidableEq V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+RobustNorinSunSqrt.lean:27:8: warning: automatically included section variable(s) unused in theorem `_private.RobustNorinSunSqrt.0.RobustNorinSun.edgeConflict_iff`:
+  [Fintype V]
+  [DecidableEq V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] [DecidableEq V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+RobustNorinSunSqrt.lean:106:8: warning: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+RobustNorinSunSqrt.lean:123:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+'RobustNorinSun.exists_cut_sqrt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RobustNorinSun.exists_cut_robust_min' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[WeightedCutRounding]
+'RobustNorinSun.round_mixedCutCost' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[ConflictWedgeCount]
+ConflictWedgeCount.lean:64:20: warning: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+'RobustNorinSun.numConflicts_wedges' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[IntegerConflictCut]
+IntegerConflictCut.lean:20:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+'RobustNorinSun.exists_cut_integer_threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[AsymptoticBlocks]
+AsymptoticBlocks.lean:49:25: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'RobustNorinSun.blockMarks_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RobustNorinSun.block_conflict_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+AsymptoticBlocks.lean:122:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+AsymptoticBlocks.lean:159:10: warning: This simp argument is unused:
+  BlockSequence
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Fintype.card_prod, nsmul_eq_mul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+AsymptoticBlocks.lean:159:56: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+AsymptoticBlocks.lean:203:49: warning: Unused tactic linter: `ring` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+AsymptoticBlocks.lean:203:49: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+AsymptoticBlocks.lean:224:31: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+AsymptoticBlocks.lean:236:41: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'RobustNorinSun.block_excess_attained' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RobustNorinSun.block_scale_limits' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[ExtremalMatching]
+ExtremalMatching.lean:37:46: warning: This simp argument is unused:
+  Finset.mem_filter
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [matchingMarks, matchingAmbient]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ExtremalMatching.lean:42:78: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+ExtremalMatching.lean:65:38: warning: This simp argument is unused:
+  Finset.mem_filter
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [matchingMarks, matchingAmbient, eq_comm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ExtremalMatching.lean:66:14: warning: This simp argument is unused:
+  Finset.mem_filter
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [matchingMarks, matchingAmbient]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ExtremalMatching.lean:94:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+ExtremalMatching.lean:150:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+ExtremalMatching.lean:187:47: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'RobustNorinSun.matching_conflict_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RobustNorinSun.matching_linear_excess' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[CappedPriceCut]
+CappedPriceCut.lean:37:0: warning: automatically included section variable(s) unused in theorem `RobustNorinSun.mark_count`:
+  [DecidableEq V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+CappedPriceCut.lean:57:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+CappedPriceCut.lean:58:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+CappedPriceCut.lean:50:0: warning: automatically included section variable(s) unused in theorem `RobustNorinSun.restore_deleted_cost`:
+  [DecidableEq V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+CappedPriceCut.lean:77:0: warning: automatically included section variable(s) unused in theorem `RobustNorinSun.threshold_conflicts`:
+  [DecidableEq V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+CappedPriceCut.lean:91:64: warning: This simp argument is unused:
+  h.1
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [markGraph, keepGraph, priceWedge, Threshold.wedge, h, h.2.1, h.2.2]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+CappedPriceCut.lean:91:69: warning: This simp argument is unused:
+  h.2.1
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [markGraph, keepGraph, priceWedge, Threshold.wedge, h, h.1, h.2.2]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+CappedPriceCut.lean:91:76: warning: This simp argument is unused:
+  h.2.2
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [markGraph, keepGraph, priceWedge, Threshold.wedge, h, h.1, h.2.1]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+CappedPriceCut.lean:96:0: warning: automatically included section variable(s) unused in theorem `RobustNorinSun.average_wedgeAt`:
+  [DecidableEq V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+CappedPriceCut.lean:136:0: warning: automatically included section variable(s) unused in theorem `RobustNorinSun.threshold_wedge_integrable`:
+  [DecidableEq V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+CappedPriceCut.lean:177:4: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+CappedPriceCut.lean:178:4: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+CappedPriceCut.lean:210:66: warning: Unused tactic linter: `ring` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+CappedPriceCut.lean:210:66: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+'RobustNorinSun.exists_cut_capped_prices' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[WeightedBlowup]
+WeightedBlowup.lean:93:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+WeightedBlowup.lean:177:59: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'RobustNorinSun.cut_of_clones' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RobustNorinSun.exists_cut_weighted_nat' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[CappedDualOptimum]
+CappedDualOptimum.lean:24:8: warning: automatically included section variable(s) unused in theorem `_private.CappedDualOptimum.0.RobustNorinSun.cappedPriceObjective_cont`:
+  [DecidableEq V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'RobustNorinSun.cappedDualValue_attained' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RobustNorinSun.exists_cut_capped_dual' depends on axioms: [propext, Classical.choice, Quot.sound]
+CappedDualOptimum.lean:80:0: warning: automatically included section variable(s) unused in theorem `RobustNorinSun.cappedDualValue_le_feasible`:
+  [DecidableEq V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'RobustNorinSun.cappedDualValue_le_feasible' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[ThresholdSupport]
+ThresholdSupport.lean:19:0: warning: automatically included section variable(s) unused in theorem `RobustNorinSun.wedgeAt_nonneg`:
+  [DecidableEq V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+ThresholdSupport.lean:32:8: warning: automatically included section variable(s) unused in theorem `_private.ThresholdSupport.0.RobustNorinSun.measurable_wedgeAt`:
+  [DecidableEq V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+ThresholdSupport.lean:87:10: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+ThresholdSupport.lean:69:0: warning: automatically included section variable(s) unused in theorem `RobustNorinSun.wedge_positive_iff_interval`:
+  [DecidableEq V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+ThresholdSupport.lean:168:4: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+ThresholdSupport.lean:169:4: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+'RobustNorinSun.exists_cut_capped_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RobustNorinSun.wedge_positive_iff_interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RobustNorinSun.exists_cut_capped_support_floor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RobustNorinSun.supportProbability_le_min_price' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RobustNorinSun.supportProbability_const_example' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[ExtremalTripartite]
+ExtremalTripartite.lean:16:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+ExtremalTripartite.lean:46:65: warning: This simp argument is unused:
+  h₀
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [h₁, h₂]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ExtremalTripartite.lean:46:69: warning: This simp argument is unused:
+  h₁
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [h₀, h₂]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ExtremalTripartite.lean:46:73: warning: This simp argument is unused:
+  h₂
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [h₀, h₁]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ExtremalTripartite.lean:54:66: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+ExtremalTripartite.lean:87:44: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+ExtremalTripartite.lean:97:68: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'RobustNorinSun.tripartite_cut_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RobustNorinSun.tripartite_cut_attains' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RobustNorinSun.tripartite_conflict_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RobustNorinSun.tripartite_constant_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[WeightedRobust]
+WeightedRobust.lean:18:8: warning: automatically included section variable(s) unused in theorem `_private.WeightedRobust.0.RobustNorinSun.adjWeight_scale`:
+  [Fintype V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+WeightedRobust.lean:62:62: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+WeightedRobust.lean:103:8: warning: automatically included section variable(s) unused in theorem `_private.WeightedRobust.0.RobustNorinSun.continuous_adjWeight`:
+  [Fintype V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'RobustNorinSun.exists_cut_weighted' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[TriangleIncidence]
+TriangleIncidence.lean:16:0: warning: automatically included section variable(s) unused in theorem `RobustNorinSun.trianglePairs_triple`:
+  [Fintype V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'RobustNorinSun.sum_ordered_triangle_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[CappedPrimalDual]
+CappedPrimalDual.lean:92:22: warning: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+CappedPrimalDual.lean:107:26: warning: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+CappedPrimalDual.lean:109:20: warning: This simp argument is unused:
+  h
+
+Hint: Omit it from the simp argument list.
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+CappedPrimalDual.lean:174:41: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+'RobustNorinSun.capped_primal_attains_dual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RobustNorinSun.capped_primal_eq_dual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RobustNorinSun.exists_cut_capped_primal_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[ReleaseAudit]
+'RobustNorinSun.exists_cut_robust_min' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RobustNorinSun.exists_cut_weighted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RobustNorinSun.exists_cut_capped_dual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RobustNorinSun.exists_cut_capped_primal_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RobustNorinSun.capped_primal_eq_dual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLP.covering_packing_duality' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RobustNorinSun.tripartite_constant_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RobustNorinSun.matching_linear_excess' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RobustNorinSun.block_scale_limits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RobustNorinSun.question8_coefficient_one' depends on axioms: [propext, Classical.choice, Quot.sound]
