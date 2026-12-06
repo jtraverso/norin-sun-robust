@@ -1,6 +1,10 @@
-import PivotIncidence
-import BlockCut
-import Mathlib.Tactic.Ring
+module
+
+public import PivotIncidence
+public import BlockCut
+public import Mathlib.Tactic.Ring
+
+@[expose] public section
 
 open Finset
 

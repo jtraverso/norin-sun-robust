@@ -1,5 +1,9 @@
-import RobustNorinSunGraph
-import ConflictPruning
+module
+
+public import RobustNorinSunGraph
+public import ConflictPruning
+
+@[expose] public section
 
 open Finset
 open scoped Sym2

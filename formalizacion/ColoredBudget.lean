@@ -1,8 +1,12 @@
-import PivotIncidence
-import WedgeAndPrice
-import RobustNorinSunDensity
-import Mathlib.Tactic.Positivity
-import Mathlib.Tactic.FieldSimp
+module
+
+public import PivotIncidence
+public import WedgeAndPrice
+public import RobustNorinSunDensity
+public import Mathlib.Tactic.Positivity
+public import Mathlib.Tactic.FieldSimp
+
+@[expose] public section
 
 open Finset
 

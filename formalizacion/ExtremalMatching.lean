@@ -1,4 +1,8 @@
-import ConflictWedgeCount
+module
+
+public import ConflictWedgeCount
+
+@[expose] public section
 
 open Finset
 open scoped Sym2

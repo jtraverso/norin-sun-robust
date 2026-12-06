@@ -1,8 +1,12 @@
-import ConflictWedgeCount
-import WeightedCutRounding
-import Mathlib.Topology.Algebra.Order.Field
-import Mathlib.Algebra.Order.Floor.Semiring
-import Mathlib.Tactic.FieldSimp
+module
+
+public import ConflictWedgeCount
+public import WeightedCutRounding
+public import Mathlib.Topology.Algebra.Order.Field
+public import Mathlib.Algebra.Order.Floor.Semiring
+public import Mathlib.Tactic.FieldSimp
+
+@[expose] public section
 
 open Finset Filter
 open scoped Topology Sym2

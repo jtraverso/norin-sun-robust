@@ -1,6 +1,10 @@
-import RobustCutInduction
-import ColoredBudget
-import Mathlib.Tactic.IntervalCases
+module
+
+public import RobustCutInduction
+public import ColoredBudget
+public import Mathlib.Tactic.IntervalCases
+
+@[expose] public section
 
 open Finset
 

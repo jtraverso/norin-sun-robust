@@ -1,4 +1,8 @@
-import ConeRatio
+module
+
+public import ConeRatio
+
+@[expose] public section
 
 open Finset
 open scoped Sym2

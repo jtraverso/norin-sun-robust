@@ -1,5 +1,9 @@
-import Question8Criterion
-import SmallIndependence
+module
+
+public import Question8Criterion
+public import SmallIndependence
+
+@[expose] public section
 
 namespace RobustNorinSun
 

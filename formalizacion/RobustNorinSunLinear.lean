@@ -1,6 +1,10 @@
-import PivotChoice
-import UniformCut
-import TriangleRestoration
+module
+
+public import PivotChoice
+public import UniformCut
+public import TriangleRestoration
+
+@[expose] public section
 
 open Finset
 

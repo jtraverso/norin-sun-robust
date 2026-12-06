@@ -1,5 +1,9 @@
-import ThresholdMoments
-import ConflictWedgeCount
+module
+
+public import ThresholdMoments
+public import ConflictWedgeCount
+
+@[expose] public section
 
 open Finset Set MeasureTheory
 open scoped Sym2

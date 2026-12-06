@@ -1,6 +1,10 @@
-import PivotAbsorption
-import PivotRestoration
-import Mathlib.Tactic.Positivity
+module
+
+public import PivotAbsorption
+public import PivotRestoration
+public import Mathlib.Tactic.Positivity
+
+@[expose] public section
 
 open Finset
 

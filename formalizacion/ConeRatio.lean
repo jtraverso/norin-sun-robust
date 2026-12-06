@@ -1,6 +1,10 @@
-import Mathlib.Combinatorics.SimpleGraph.Clique
-import Mathlib.Topology.Algebra.Order.Field
-import Mathlib.Tactic
+module
+
+public import Mathlib.Combinatorics.SimpleGraph.Clique
+public import Mathlib.Topology.Algebra.Order.Field
+public import Mathlib.Tactic
+
+@[expose] public section
 
 open Finset Filter
 open scoped Sym2 Topology

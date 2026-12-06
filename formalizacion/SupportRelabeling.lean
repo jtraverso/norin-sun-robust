@@ -1,5 +1,9 @@
-import PositionSupport
-import Mathlib.Data.Fintype.EquivFin
+module
+
+public import PositionSupport
+public import Mathlib.Data.Fintype.EquivFin
+
+@[expose] public section
 
 open Finset
 

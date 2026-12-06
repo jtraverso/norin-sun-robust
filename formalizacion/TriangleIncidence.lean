@@ -1,5 +1,9 @@
-import CappedDualOptimum
-import Mathlib.Combinatorics.SimpleGraph.Clique
+module
+
+public import CappedDualOptimum
+public import Mathlib.Combinatorics.SimpleGraph.Clique
+
+@[expose] public section
 
 open Finset
 open scoped Sym2

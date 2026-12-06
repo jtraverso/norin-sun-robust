@@ -1,6 +1,10 @@
-import WedgeAndPrice
-import Mathlib.Tactic.Linarith
-import Mathlib.Tactic.Ring
+module
+
+public import WedgeAndPrice
+public import Mathlib.Tactic.Linarith
+public import Mathlib.Tactic.Ring
+
+@[expose] public section
 
 open Finset
 

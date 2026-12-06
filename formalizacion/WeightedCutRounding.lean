@@ -1,4 +1,8 @@
-import RobustNorinSunSqrt
+module
+
+public import RobustNorinSunSqrt
+
+@[expose] public section
 
 open Finset
 

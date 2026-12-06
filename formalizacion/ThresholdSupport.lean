@@ -1,7 +1,11 @@
-import CappedPriceCut
-import IntegerConflictCut
-import RobustNorinSunOptimization
-import Mathlib.Algebra.Order.Floor.Semiring
+module
+
+public import CappedPriceCut
+public import IntegerConflictCut
+public import RobustNorinSunOptimization
+public import Mathlib.Algebra.Order.Floor.Semiring
+
+@[expose] public section
 
 open Finset MeasureTheory
 open scoped Sym2

@@ -1,5 +1,9 @@
-import RobustCutInduction
-import ColoredBudget
+module
+
+public import RobustCutInduction
+public import ColoredBudget
+
+@[expose] public section
 
 open Finset
 

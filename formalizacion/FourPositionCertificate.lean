@@ -1,6 +1,10 @@
-import Mathlib.Data.Fintype.Fin
-import Mathlib.Tactic.FinCases
-import Mathlib.Tactic.NormNum
+module
+
+public import Mathlib.Data.Fintype.Fin
+public import Mathlib.Tactic.FinCases
+public import Mathlib.Tactic.NormNum
+
+@[expose] public section
 
 namespace RobustNorinSun.FourPositions
 

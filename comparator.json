@@ -1,0 +1,19 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "RobustNorinSunSubmission.robust_cut"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "definition_names": [
+    "RobustNorinSunSubmission.internalGraph",
+    "RobustNorinSunSubmission.conflictsAt",
+    "RobustNorinSunSubmission.edgeConflict",
+    "RobustNorinSunSubmission.numConflicts",
+    "RobustNorinSunSubmission.cutConstant"
+  ]
+}

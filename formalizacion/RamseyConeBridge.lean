@@ -1,5 +1,9 @@
-import ConeRatio
-import Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics
+module
+
+public import ConeRatio
+public import Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics
+
+@[expose] public section
 
 open Filter Topology
 

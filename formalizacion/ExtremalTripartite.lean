@@ -1,5 +1,9 @@
-import WeightedBlowup
-import Mathlib.Tactic.FinCases
+module
+
+public import WeightedBlowup
+public import Mathlib.Tactic.FinCases
+
+@[expose] public section
 
 open Finset
 

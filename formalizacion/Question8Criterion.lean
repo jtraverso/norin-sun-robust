@@ -1,4 +1,8 @@
-import ConeTriangleCover
+module
+
+public import ConeTriangleCover
+
+@[expose] public section
 
 open Finset
 

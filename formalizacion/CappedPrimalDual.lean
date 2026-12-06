@@ -1,6 +1,10 @@
-import TriangleIncidence
-import ThresholdSupport
-import FiniteLPDuality
+module
+
+public import TriangleIncidence
+public import ThresholdSupport
+public import FiniteLPDuality
+
+@[expose] public section
 
 open Finset Set
 open scoped Sym2

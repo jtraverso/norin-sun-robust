@@ -1,5 +1,9 @@
-import FourPositionTransport
-import SupportRelabeling
+module
+
+public import FourPositionTransport
+public import SupportRelabeling
+
+@[expose] public section
 
 open Finset
 

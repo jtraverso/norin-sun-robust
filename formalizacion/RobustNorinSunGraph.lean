@@ -1,5 +1,9 @@
-import RobustNorinSunLinear
-import Mathlib.Combinatorics.SimpleGraph.DegreeSum
+module
+
+public import RobustNorinSunLinear
+public import Mathlib.Combinatorics.SimpleGraph.DegreeSum
+
+@[expose] public section
 
 open Finset
 

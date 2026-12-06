@@ -1,6 +1,10 @@
-import FourPositionGlobal
-import Mathlib.Tactic.Ring
-import Mathlib.Tactic.Linarith
+module
+
+public import FourPositionGlobal
+public import Mathlib.Tactic.Ring
+public import Mathlib.Tactic.Linarith
+
+@[expose] public section
 
 open Finset
 

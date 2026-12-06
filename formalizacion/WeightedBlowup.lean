@@ -1,7 +1,11 @@
-import WeightedCutRounding
-import ConflictWedgeCount
-import Mathlib.Tactic.FieldSimp
-import Mathlib.Algebra.BigOperators.Group.Finset.Sigma
+module
+
+public import WeightedCutRounding
+public import ConflictWedgeCount
+public import Mathlib.Tactic.FieldSimp
+public import Mathlib.Algebra.BigOperators.Group.Finset.Sigma
+
+@[expose] public section
 
 open Finset
 

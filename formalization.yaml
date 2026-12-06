@@ -1,0 +1,36 @@
+version: "v1.0"
+project:
+  name: "A Robust Norin–Sun Inequality for Marked Graphs"
+  description: "The quantitative cut inequality of Theorem 1 for sets of marked edges with conflicts."
+  authors: ["Juan Pablo Traverso Gianini"]
+  responsible_maintainers: ["Juan Pablo Traverso Gianini"]
+  license: Apache-2.0
+classification:
+  arxiv: [math.CO]
+  msc2020: ["05C35", "05C70"]
+sources:
+  - title: "A Robust Norin–Sun Inequality for Marked Graphs"
+    authors: ["Juan Pablo Traverso Gianini"]
+    id: "10.5281/zenodo.24883965"
+    type: preprint
+    location: "Theorem 1"
+    relationship: formalizes
+status:
+  scope: "The robust cut inequality of Theorem 1."
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: []
+automation:
+  methods:
+    - method: agent
+      models: ["ChatGPT/Codex (OpenAI)"]
+      framework: Codex
+      tool_setup: "Lean formalization and comparator packaging."
+review:
+  status: agent-reviewed
+  reviewers: ["OpenAI Codex"]
+  notes: "Aligned with Theorem 1 and the audited preprint."
+alignment:
+  namespace: RobustNorinSunSubmission
+  statements:
+    - {source: "Theorem 1", lean: RobustNorinSunSubmission.robust_cut, module: Challenge, status: proved}

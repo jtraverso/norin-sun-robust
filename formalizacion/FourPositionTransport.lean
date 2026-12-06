@@ -1,8 +1,12 @@
-import FourPositionCertificate
-import PositionSupport
-import Mathlib.Tactic.IntervalCases
-import Mathlib.Data.Fintype.BigOperators
-import Mathlib.Algebra.BigOperators.Ring.Finset
+module
+
+public import FourPositionCertificate
+public import PositionSupport
+public import Mathlib.Tactic.IntervalCases
+public import Mathlib.Data.Fintype.BigOperators
+public import Mathlib.Algebra.BigOperators.Ring.Finset
+
+@[expose] public section
 
 open Finset
 

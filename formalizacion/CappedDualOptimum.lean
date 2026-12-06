@@ -1,5 +1,9 @@
-import CappedPriceCut
-import Mathlib.Topology.Order.Compact
+module
+
+public import CappedPriceCut
+public import Mathlib.Topology.Order.Compact
+
+@[expose] public section
 
 open Finset Set
 open scoped Sym2

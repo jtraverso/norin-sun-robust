@@ -1,6 +1,10 @@
-import WeightedBlowup
-import Mathlib.Topology.Algebra.Order.Field
-import Mathlib.Algebra.Order.Floor.Semiring
+module
+
+public import WeightedBlowup
+public import Mathlib.Topology.Algebra.Order.Field
+public import Mathlib.Algebra.Order.Floor.Semiring
+
+@[expose] public section
 
 open Finset Filter
 open scoped Topology

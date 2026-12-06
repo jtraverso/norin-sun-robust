@@ -1,5 +1,9 @@
-import ConeRatio
-import Erdos134
+module
+
+public import ConeRatio
+public import Erdos134
+
+@[expose] public section
 
 open Filter Topology
 
