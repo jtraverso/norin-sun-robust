@@ -1,4 +1,4 @@
-version: "v1.0"
+version: "v0.4"
 project:
   name: "A Robust Norin–Sun Inequality for Marked Graphs"
   description: "The quantitative cut inequality of Theorem 1 for sets of marked edges with conflicts."
