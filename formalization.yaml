@@ -16,10 +16,10 @@ sources:
     location: "Theorem 1"
     relationship: formalizes
 status:
-  scope: "The robust cut inequality of Theorem 1."
+  scope: "The robust cut inequality of Theorem 1. The checked theorem uses no custom axioms."
   sorry_count: 0
   sorry_in_definitions: 0
-  axioms: []
+  axioms: [propext, Classical.choice, Quot.sound]
 automation:
   methods:
     - method: agent

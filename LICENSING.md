@@ -1,7 +1,8 @@
-# License / Licencia
+# License
 
 Copyright © 2026 Juan Pablo Traverso Gianini.
 
-The manuscript, translation, companion, proof ledger, Question 8 note, and original figures are available under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Los documentos y las figuras originales se distribuyen bajo esa licencia.
-
-The original verification code follows the [Apache License 2.0](LICENSE). The source notices identify reused material. External dependencies retain their original terms.
+All files distributed in this snapshot are licensed under the Apache License,
+Version 2.0, in [LICENSE](LICENSE). Pinned dependencies fetched separately
+retain their own licenses. The preprint is available separately via its
+[DOI](https://doi.org/10.5281/zenodo.24883965).

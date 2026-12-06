@@ -1,30 +1,16 @@
 name = "norin_sun_robusto"
 version = "0.1.0"
-defaultTargets = ["RobustNorinSunArithmetic", "RobustNorinSunFormalization"]
-
-[[lean_lib]]
-name = "RobustNorinSunArithmetic"
+defaultTargets = ["Challenge", "Solution"]
 
 [[lean_lib]]
 name = "RobustNorinSunDensity"
 srcDir = "optimizacion"
-globs = ["RobustNorinSunDensity", "RobustNorinSunOptimization"]
+globs = ["RobustNorinSunDensity"]
 
 [[lean_lib]]
 name = "RobustNorinSunFormalization"
 srcDir = "formalizacion"
-globs = [
-  "AsymptoticBlocks", "BlockCut", "CappedDualOptimum", "CappedPriceCut",
-  "CappedPrimalDual", "ColoredBudget", "ConeRatio", "ConeTriangleCover",
-  "ConflictPruning", "ConflictWedgeCount", "ExtremalMatching", "ExtremalTripartite",
-  "FiniteLPDuality", "IntegerConflictCut",
-  "FourPositionCertificate", "FourPositionGlobal", "FourPositionTransport",
-  "PivotAbsorption", "PivotChoice", "PivotIncidence", "PivotRestoration", "RamseyConeBridge",
-  "PositionSupport", "Question8Criterion", "RobustCutInduction", "RobustNorinSunGraph",
-  "RobustNorinSunLinear", "RobustNorinSunSqrt", "SupportRelabeling",
-  "ThresholdMoments", "ThresholdSupport", "TriangleIncidence", "TriangleRestoration", "UniformCut", "WedgeAndPrice",
-  "WeightedBlowup", "WeightedCutRounding", "WeightedRobust"
-]
+globs = ["BlockCut", "ColoredBudget", "ConflictPruning", "FourPositionCertificate", "FourPositionGlobal", "FourPositionTransport", "PivotAbsorption", "PivotChoice", "PivotIncidence", "PivotRestoration", "PositionSupport", "RobustCutInduction", "RobustNorinSunGraph", "RobustNorinSunLinear", "RobustNorinSunSqrt", "SupportRelabeling", "TriangleRestoration", "UniformCut", "WedgeAndPrice"]
 
 [[require]]
 name = "mathlib"
